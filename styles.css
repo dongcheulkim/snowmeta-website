@@ -1778,6 +1778,15 @@ body.nav-open {
     position: relative;
 }
 
+.branch-open {
+    font-family: var(--korean);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--gold-dark);
+    letter-spacing: 0.02em;
+    margin: -12px 0 18px;
+}
+
 .branch-info {
     font-size: 15px;
     margin: 14px 0;
