@@ -229,11 +229,15 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // 팀원 카드 클릭 이벤트
     teamCards.forEach(card => {
-        card.addEventListener('click', function() {
+        card.addEventListener('click', function(e) {
+            // 인스타그램 링크는 창을 열지 않고 그대로 이동
+            if (e.target.closest('.team-insta')) return;
+
             const name = this.querySelector('h3').textContent;
             const role = this.querySelector('.team-role').textContent;
             const exp = this.querySelector('.team-exp') ? this.querySelector('.team-exp').textContent : '';
             const details = this.querySelector('.team-detail');
+            const insta = this.querySelector('.team-insta');
 
             let detailsHTML = '';
             if (details) {
@@ -301,6 +305,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             <h2>${name}</h2>
                             <p class="team-modal-role">${role}</p>
                             ${exp ? `<p class="team-modal-exp">${exp}</p>` : ''}
+                            ${insta ? `<p class="team-modal-insta"><a href="${insta.getAttribute('href')}" target="_blank" rel="noopener">${insta.textContent}</a></p>` : ''}
                         </div>
                         <div class="team-modal-right">
                             <div class="team-modal-details">
