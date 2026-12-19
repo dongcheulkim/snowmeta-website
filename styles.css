@@ -236,42 +236,18 @@ vercel-toolbar,
 .panel:hover img { opacity: 0.82; }
 
 .panel .cap {
-    --cap-b: 24px;
-    --cap-s: 17px;
     position: absolute;
     left: 24px;
     right: 24px;
     bottom: 22px;
     z-index: 1;
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
 }
 
-.panel .cap b { font-size: var(--cap-b); line-height: 1.3; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
-.panel .cap span { font-size: var(--cap-s); line-height: 1.4; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--on-dark-2); white-space: nowrap; }
-
-/* 이름 아래에 값을 두는 꼴: 영문일 때와 칸이 좁을 때.
-   값이 없는 칸(탑시트 제거)도 이름 줄이 옆 칸과 맞도록 두 줄 높이를 잡아 둔다 */
-.lang-en .panel .cap {
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: 0;
-    min-height: calc(var(--cap-b) * 1.3 + var(--cap-s) * 1.4);
-}
+/* 사진 위에는 작업 이름만 둔다 (금액은 금액안내 쪽에서) */
+.panel .cap b { display: block; font-size: 24px; line-height: 1.3; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
 
 @media (max-width: 1240px) {
-    .panel .cap {
-        --cap-b: clamp(18px, 1.9vw, 24px);
-        --cap-s: 15px;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        gap: 0;
-        min-height: calc(var(--cap-b) * 1.3 + var(--cap-s) * 1.4);
-    }
+    .panel .cap b { font-size: clamp(18px, 1.9vw, 24px); }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -703,6 +679,7 @@ vercel-toolbar,
     .hero-hours { margin-bottom: 16px; }
     .wall { grid-template-columns: 1fr 1fr; height: auto; gap: 3px; }
     .panel { aspect-ratio: 1 / 1; }
+    .panel .cap b { font-size: 22px; }
 
     .sec { padding: 96px 0; }
     .sec.tight-top { padding-top: 0; }
@@ -752,7 +729,8 @@ vercel-toolbar,
     .hero-hours { font-size: 15px; }
     .btn { min-height: 48px; padding: 0 22px; font-size: 15px; }
     .link { font-size: 15px; }
-    .panel .cap { --cap-b: 18px; --cap-s: 14px; left: 14px; right: 14px; bottom: 12px; }
+    .panel .cap { left: 14px; right: 14px; bottom: 12px; }
+    .panel .cap b { font-size: 18px; }
     .panel::after { height: 110px; }
 
     .sec { padding: 72px 0; }
@@ -821,7 +799,7 @@ vercel-toolbar,
 }
 
 @media (max-width: 360px) {
-    .panel .cap { --cap-b: 15px; --cap-s: 13px; }
+    .panel .cap b { font-size: 15px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
