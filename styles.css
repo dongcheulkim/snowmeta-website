@@ -380,6 +380,7 @@ vercel-toolbar,
     font-weight: 700;
 }
 
+.ath-grid figcaption b { font-weight: 700; }
 .ath-grid figcaption span { font-size: 15px; font-weight: 400; color: var(--ink-3); }
 
 /* ---------- 마무리 ---------- */
