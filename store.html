@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>스토어 - 스노우메타 스키정비</title>
     <meta name="description" content="스노우메타 공식 스토어 — 곧 만나뵙겠습니다.">
-    <meta name="theme-color" content="#0a0a0a">
+    <meta name="theme-color" content="#f2f4f5">
     <link rel="icon" type="image/svg+xml" href="images/logo.svg">
     <link rel="apple-touch-icon" href="images/logo.svg">
     <link rel="canonical" href="https://snowmeta.kr/store.html">
@@ -17,9 +17,6 @@
     <meta property="og:url" content="https://snowmeta.kr/store.html">
     <meta property="og:locale" content="ko_KR">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -33,7 +30,7 @@
                 <li><a href="branches.html" data-en="Branches">지점안내</a></li>
                 <li><a href="team.html" data-en="Athletes">소속선수</a></li>
                 <li><a href="pricing.html" data-en="Pricing">금액안내</a></li>
-                <li><a href="store.html" data-en="Store">스토어</a></li>
+                <li><a href="store.html" data-en="Store" aria-current="page">스토어</a></li>
                 <li><a href="contact.html" data-en="Contact">문의하기</a></li>
             </ul>
             <div class="nav-right">
@@ -42,28 +39,23 @@
                     <span class="lang-divider">/</span>
                     <button data-lang="en">EN</button>
                 </div>
-                <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+                <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span class="when-closed" data-en="Menu">메뉴</span><span class="when-open" data-en="Close">닫기</span></button>
             </div>
         </div>
     </nav>
 
     <!-- 페이지 헤더 -->
-    <section class="page-header">
+    <section class="page-head">
         <div class="container">
             <h1 data-en="Store">스토어</h1>
         </div>
     </section>
 
     <!-- 스토어 -->
-    <section class="section">
+    <section class="page-body">
         <div class="container">
-            <div class="coming-soon">
-                <span class="coming-soon-tag">Coming Soon</span>
-                <h2 data-en="In Preparation">준비중입니다</h2>
+            <div class="soon coming-soon">
+                <h2 data-en="In preparation">준비중입니다</h2>
                 <p data-en="See you soon">곧 만나뵙겠습니다</p>
             </div>
         </div>
@@ -72,14 +64,17 @@
     <!-- 푸터 -->
     <footer class="footer">
         <div class="container">
-            <p class="footer-brand">Snow Meta</p>
+            <a href="index.html" class="footer-brand"><img src="images/logo.svg" alt="스노우메타"></a>
             <div class="footer-contact">
-                <p data-en="KakaoTalk: @snowmeta">카카오톡: @스노우메타</p>
-                <p data-en="Instagram: @snow.meta">인스타그램: @snow.meta</p>
-                <p data-en="Email: snowmeta@naver.com">이메일: snowmeta@naver.com</p>
+                <p data-en='KakaoTalk <a href="https://pf.kakao.com/_xkDVBn" target="_blank" rel="noopener">@snowmeta</a>'>카카오톡 <a href="https://pf.kakao.com/_xkDVBn" target="_blank" rel="noopener">@스노우메타</a></p>
+                <p data-en='Instagram <a href="https://www.instagram.com/snow.meta" target="_blank" rel="noopener">@snow.meta</a>'>인스타그램 <a href="https://www.instagram.com/snow.meta" target="_blank" rel="noopener">@snow.meta</a></p>
+                <p data-en='Email <a href="mailto:snowmeta@naver.com">snowmeta@naver.com</a>'>이메일 <a href="mailto:snowmeta@naver.com">snowmeta@naver.com</a></p>
+                <p class="footer-hours" data-en="Service Hours 08:00 – 20:00">CS 운영시간 08:00 – 20:00</p>
             </div>
-            <p class="footer-hours" data-en="Service Hours 08:00 – 20:00">CS 운영시간 08:00 - 20:00</p>
-            <p class="footer-copy">© SnowMeta. All Rights Reserved.</p>
+            <div class="footer-side">
+                <p class="footer-tagline">Wax. Edge. Glide. Repeat.</p>
+                <p class="footer-copy">© SnowMeta. All Rights Reserved.</p>
+            </div>
         </div>
     </footer>
 

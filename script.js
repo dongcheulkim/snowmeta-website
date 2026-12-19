@@ -150,16 +150,8 @@ const observer = new IntersectionObserver(function(entries) {
     });
 }, observerOptions);
 
-// 카드 요소들에 애니메이션 적용
+// 내용은 스크립트 없이도 처음부터 보이게 둔다 (카드를 숨겼다 띄우던 것은 뺌)
 document.addEventListener('DOMContentLoaded', function() {
-    const cards = document.querySelectorAll('.about-card, .branch-card, .team-card, .pricing-card');
-    cards.forEach(card => {
-        card.style.opacity = '0';
-        card.style.transform = 'translateY(30px)';
-        card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-        observer.observe(card);
-    });
-
     // 홈페이지 reveal 요소 (V2)
     const revealEls = document.querySelectorAll('.reveal');
     if (revealEls.length > 0) {
@@ -309,7 +301,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         </div>
                         <div class="team-modal-right">
                             <div class="team-modal-details">
-                                <h3>이력 및 경력</h3>
+                                <h3>${document.documentElement.lang === 'en' ? 'Career' : '이력 및 경력'}</h3>
                                 ${detailsHTML}
                             </div>
                         </div>
